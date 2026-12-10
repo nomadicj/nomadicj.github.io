@@ -59,4 +59,21 @@ kramdown:
   hard_wrap: false
 
 plugins: ['jekyll-paginate', 'jekyll-seo-tag', 'jekyll-sitemap']
-exclude: ['README.md', 'Gemfile', 'Gemfile.lock', 'screenshot.png', '*.backup']
+exclude:
+  # Jekyll's defaults (setting exclude replaces them, so keep them here)
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  # Repository files that aren't part of the site
+  - README.md
+  - CLAUDE.md
+  - LICENSE
+  - .dockerignore
+  - docker-compose.yml
+  - scripts/
+  - screenshot.png
+  - '*.backup'
