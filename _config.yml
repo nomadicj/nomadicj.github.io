@@ -40,14 +40,6 @@ permalink: /:year/:title/
 markdown: kramdown
 highlighter: rouge
 
-collections:
-  ideas:
-    output: true
-    permalink: /:collection/:title
-  idea:
-    output: true
-    permalink: /:collection
-
 sass:
     sass_dir: _sass
     style: compressed
@@ -74,6 +66,5 @@ exclude:
   - LICENSE
   - .dockerignore
   - docker-compose.yml
-  - scripts/
   - screenshot.png
   - '*.backup'
