@@ -78,10 +78,10 @@ Both are exceptional product managers. Neither is failing due to lack of skill. 
 
 Organizations often misinterpret stage mismatch as performance problems:
 
-**"They're not strategic enough"** (Enterprise person in startup who over-plans)
-**"They're not detail-oriented"** (Startup person in enterprise who under-plans)
-**"They don't understand our customers"** (Different data/feedback loops at different stages)
-**"They're not collaborative"** (Different collaboration patterns at different stages)
+- **"They're not strategic enough"** (Enterprise person in startup who over-plans)
+- **"They're not detail-oriented"** (Startup person in enterprise who under-plans)
+- **"They don't understand our customers"** (Different data/feedback loops at different stages)
+- **"They're not collaborative"** (Different collaboration patterns at different stages)
 
 These aren't capability problems—they're environmental mismatches.
 
