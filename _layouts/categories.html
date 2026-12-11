@@ -1,17 +1,18 @@
 ---
 layout: default
 ---
+<article class="post-container">
 <h2>Categories:</h2>
 <div class="categories"> 
 {% for catitem in site.categories  %} 
-  <a href="#{{ catitem[0] }}">{{  catitem[0] }}</a>
+  <a href="#{{ catitem[0] | slugify }}">{{  catitem[0] }}</a>
 {% endfor %}
 </div>
 
 <!-- iterate through all categories on the site --> 
 {% for catitem in site.categories %} 
   <!-- for each tag, create an anchor by using the tag name as an id --> 
-  <div id="{{ catitem[0] }}">  
+  <div id="{{ catitem[0] | slugify }}">  
     <h3> {{ catitem[0] }} </h3>  <!-- for create a heading --> 
 
     <ul> <!-- create the list of posts -->
@@ -27,3 +28,4 @@ layout: default
     </ul>
   </div>
 {% endfor %}
+</article>

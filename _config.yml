@@ -42,7 +42,6 @@ defaults:
 
 # Build settings
 destination: _site
-paginate: 10
 permalink: /:year/:title/
 markdown: kramdown
 highlighter: rouge
@@ -65,7 +64,7 @@ kramdown:
   # do not replace newlines by <br>s
   hard_wrap: false
 
-plugins: ['jekyll-paginate', 'jekyll-feed', 'jekyll-seo-tag', 'jekyll-sitemap']
+plugins: ['jekyll-feed', 'jekyll-seo-tag', 'jekyll-sitemap']
 exclude:
   # Jekyll's defaults (setting exclude replaces them, so keep them here)
   - Gemfile
