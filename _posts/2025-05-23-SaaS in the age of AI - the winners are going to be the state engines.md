@@ -1,13 +1,14 @@
 ---
 layout: post
 title: "SaaS in the age of AI: the winners are going to be the state engines"
-date: 2025-05-10 12:00:00
+date: 2025-05-23 10:46:31
 categories: [technology, saas, ai, strategy]
 tags: [ai, saas, data, state management, competitive advantage]
 description: "In my experience, SaaS companies with sophisticated state engines will dominate the AI era while those focused on interfaces will find themselves commoditized."
 keywords: ["SaaS strategy", "AI disruption", "state engines", "data modeling", "competitive advantage", "software architecture", "domain expertise", "tech leadership"]
+last_modified_at: 2025-05-25
 history:
-  - date: "2025-05-10"
+  - date: "2025-05-23"
     change: "Initial publication"
   - date: "2025-05-25"
     change: "Reworked to use observational tone and added organizational context"

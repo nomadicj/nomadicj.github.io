@@ -3,8 +3,12 @@ title:  "Splitting Hives | The Key Way to Grow Engineering Organizations While M
 date:   2022-11-23 21:00:00
 categories: [ops]
 tags: [dev management, culture, team growth, engineering leadership]
-updated: 2025-05-24
-update_note: "Extensively revised for clarity, improved structure, and expanded practical guidance"
+last_modified_at: 2025-05-24
+history:
+  - date: "2022-11-23"
+    change: "Written as a draft; first published on 2023-08-08"
+  - date: "2025-05-24"
+    change: "Extensively revised for clarity, improved structure, and expanded practical guidance"
 ---
 
 ## Nature Analogies in Engineering Leadership

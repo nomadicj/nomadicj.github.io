@@ -1,12 +1,12 @@
 ---
 title: "Buyer Beware | The Complete M&A Due Diligence Guide for Engineering Leaders"
-date: 2023-09-25 10:00:00
+date: 2025-05-24 22:35:47
 categories: [m&a considerations]
 tags: [m&a, due diligence, engineering leadership, acquisition, merger]
 series: "buyer-beware-ma"
 series_index: true
-updated: 2025-05-24
-update_note: "Restructured as comprehensive series with improved navigation"
+redirect_from:
+  - /2023/Buyer-Beware-M&A-Series-Index/
 ---
 
 ## Introduction
@@ -23,7 +23,7 @@ Failed acquisitions often stem from overlooked operational, cultural, or structu
 
 This guide is organized into focused articles covering each critical evaluation area:
 
-### [Part 1: Operations Assessment](/2023/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-Operations/)
+### [Part 1: Operations Assessment](/2022/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-Operations/)
 **Essential operational capabilities and infrastructure maturity**
 - Infrastructure and cloud architecture evaluation
 - Development operations and CI/CD maturity
@@ -31,7 +31,7 @@ This guide is organized into focused articles covering each critical evaluation 
 - Cost structure and operational efficiency
 - Data literacy and monitoring capabilities
 
-### [Part 2: People and Culture](/2023/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-People/)
+### [Part 2: People and Culture](/2022/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-People/)
 **Team composition, culture fit, and retention strategies**
 - Team composition and skill assessment
 - Cultural alignment and integration challenges
@@ -39,7 +39,7 @@ This guide is organized into focused articles covering each critical evaluation 
 - Retention risks and mitigation strategies
 - Leadership transition planning
 
-### [Part 3: Technology and Architecture](/2023/Buyer-Beware-Technology-Architecture/)
+### [Part 3: Technology and Architecture](/2025/Buyer-Beware-Technology-Architecture/)
 **Technical debt, scalability, and architectural decisions**
 - Code quality and technical debt assessment
 - Architecture scalability and modernization needs
@@ -47,7 +47,7 @@ This guide is organized into focused articles covering each critical evaluation 
 - Integration complexity and timeline estimation
 - Innovation capacity and development velocity
 
-### [Part 4: Business Integration Planning](/2024/Buyer-Beware-Business-Integration/)
+### [Part 4: Business Integration Planning](/2025/Buyer-Beware-Business-Integration/)
 **Post-acquisition integration planning and execution**
 - Integration timeline and milestone planning
 - Customer and product portfolio alignment
@@ -74,4 +74,4 @@ Thank you to colleagues past and present who have contributed insights, war stor
 
 ---
 
-**Complete Series**: Start with [Part 1: Operations Assessment](/2023/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-Operations/) for a comprehensive framework covering all aspects of M&A due diligence for engineering leaders.
+**Complete Series**: Start with [Part 1: Operations Assessment](/2022/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-Operations/) for a comprehensive framework covering all aspects of M&A due diligence for engineering leaders.

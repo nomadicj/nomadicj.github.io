@@ -4,11 +4,17 @@ date: 2023-08-09 21:00:00
 categories: [organisation structure, leadership]
 tags: [team composition, strike teams, service teams, shared services, maintenance teams]
 description: "A detailed breakdown of four team structures based on experience, including when each type works best and how to maintain business value connection."
+last_modified_at: 2025-05-25
+history:
+  - date: "2023-08-09"
+    change: "Initial publication, as \"Team composition - What team compositions should I be using to achieve my goals?\""
+  - date: "2025-05-25"
+    change: "Reworked with revised team sizes and a stronger focus on business value; retitled"
 ---
 
 In my experience, there are four distinct team types that serve different organizational contexts and business needs. Each has specific characteristics that make it effective in certain situations and problematic in others. Understanding when and how to deploy these team types is crucial for maintaining the business value connection that prevents teams from becoming self-validating.
 
-*This article builds on the framework outlined in [Team Composition: Matching Structure to Organizational Context](/2023/08/08/Team-Composition-Matching-Structure-to-Organizational-Context.html). If you haven't read that piece, it provides essential context for understanding when to use these team types.*
+*This article builds on the framework outlined in [Team Composition: Matching Structure to Organizational Context](/2025/Team-Composition-Matching-Structure-to-Organizational-Context/). If you haven't read that piece, it provides essential context for understanding when to use these team types.*
 
 ## Strike Teams - The "get it done" team
 

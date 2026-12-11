@@ -1,8 +1,10 @@
 ---
 title:  "If Everyone Is Responsible, No One Is Responsible"
-date:   2024-12-15 14:00:00
+date:   2025-05-24 23:37:18
 categories: [leadership]
 tags: [accountability, decision-making, management philosophy, engineering leadership]
+redirect_from:
+  - /2024/If-Everyone-Is-Responsible-No-One-Is-Responsible/
 ---
 
 ## The Accountability Paradox

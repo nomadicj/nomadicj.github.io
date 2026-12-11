@@ -1,15 +1,23 @@
 ---
 title: "Buyer Beware | Part 2: People and Culture Assessment"
-date: 2023-11-25 12:00:00
+date: 2022-11-25 12:00:00
 categories: [m&a considerations]
 tags: [m&a, people, culture, team assessment, retention]
 series: "buyer-beware-ma"
 series_part: 2
-updated: 2025-05-24
-update_note: "Completed incomplete sections and expanded practical guidance"
+last_modified_at: 2025-05-24
+history:
+  - date: "2022-11-25"
+    change: "Initial publication, as part of \"Buyer Beware | Considerations when weighing an M&A opportunity\""
+  - date: "2023-08-09"
+    change: "Split out as a separate post"
+  - date: "2025-05-24"
+    change: "Completed incomplete sections and expanded practical guidance; became Part 2 of the Buyer Beware series"
+redirect_from:
+  - /2023/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-People/
 ---
 
-*This is Part 2 of the [Buyer Beware M&A Series](/2023/Buyer-Beware-M&A-Series-Index/).*
+*This is Part 2 of the [Buyer Beware M&A Series](/2025/Buyer-Beware-M&A-Series-Index/).*
 
 ## People and Culture Assessment Framework
 
@@ -312,8 +320,8 @@ Key principles for people assessment:
 
 The most successful acquisitions invest as much effort in people integration as they do in technical integration. The teams you acquire today will determine your innovation capacity tomorrow.
 
-**Next in Series**: [Part 3: Technology and Architecture Assessment](/2023/Buyer-Beware-Technology-Architecture/)
+**Next in Series**: [Part 3: Technology and Architecture Assessment](/2025/Buyer-Beware-Technology-Architecture/)
 
 ---
 
-*Previous: [Part 1: Operations Assessment](/2023/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-Operations/) | Return to [Series Index](/2023/Buyer-Beware-M&A-Series-Index/)*
+*Previous: [Part 1: Operations Assessment](/2022/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-Operations/) | Return to [Series Index](/2025/Buyer-Beware-M&A-Series-Index/)*

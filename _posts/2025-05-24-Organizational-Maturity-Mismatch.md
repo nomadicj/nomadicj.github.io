@@ -1,8 +1,10 @@
 ---
 title: "The Organizational Mismatch Problem | Why Great People Fail in the Wrong Stage"
-date: 2024-11-15 14:00:00
+date: 2025-05-24 23:31:00
 categories: [leadership]
 tags: [hiring, organizational development, team scaling, startup culture, enterprise culture]
+redirect_from:
+  - /2024/Organizational-Maturity-Mismatch/
 ---
 
 ## The High Performer Who Can't Perform

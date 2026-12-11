@@ -1,15 +1,24 @@
 ---
 title: "Buyer Beware | Part 1: Operations Assessment"
-date: 2023-10-25 11:00:00
+date: 2022-11-25 11:00:00
 categories: [m&a considerations]
 tags: [m&a, operations, infrastructure, devops, security]
 series: "buyer-beware-ma"
 series_part: 1
-updated: 2025-05-24
-update_note: "Completed incomplete sections and improved structure"
+last_modified_at: 2025-05-24
+history:
+  - date: "2022-11-25"
+    change: "Initial publication, as \"Buyer Beware | Considerations when weighing an M&A opportunity\""
+  - date: "2023-08-09"
+    change: "Split into separate Operations and People posts"
+  - date: "2025-05-24"
+    change: "Completed incomplete sections and improved structure; became Part 1 of the Buyer Beware series"
+redirect_from:
+  - /2023/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-Operations/
+  - /2022/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity/
 ---
 
-*This is Part 1 of the [Buyer Beware M&A Series](/2023/Buyer-Beware-M&A-Series-Index/).*
+*This is Part 1 of the [Buyer Beware M&A Series](/2025/Buyer-Beware-M&A-Series-Index/).*
 
 ## Operations Assessment Framework
 
@@ -227,8 +236,8 @@ Key takeaways for your operational assessment:
 4. **Risk management**: Understand and plan for operational risks before they become problems
 5. **Integration complexity**: Factor operational differences into your acquisition timeline and budget
 
-**Next in Series**: [Part 2: People and Culture Assessment](/2023/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-People/) covers team composition, cultural alignment, and retention strategies.
+**Next in Series**: [Part 2: People and Culture Assessment](/2022/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-People/) covers team composition, cultural alignment, and retention strategies.
 
 ---
 
-*Return to [Buyer Beware Series Index](/2023/Buyer-Beware-M&A-Series-Index/)*
+*Return to [Buyer Beware Series Index](/2025/Buyer-Beware-M&A-Series-Index/)*
