@@ -1,9 +1,10 @@
 ---
 title:  "Splitting Hives: Growing Engineering Organizations Without Losing Culture"
+description: "When an engineering team gets too big, split it like a beehive: seed the new team with people, technical and product leads from the original so the culture carries over."
 date:   2022-11-23 21:00:00
 categories: [ops]
 tags: [dev management, culture, team growth, engineering leadership]
-updated: 2025-05-24
+last_modified_at: 2025-05-24
 update_note: "Extensively revised for clarity, improved structure, and expanded practical guidance"
 ---
 

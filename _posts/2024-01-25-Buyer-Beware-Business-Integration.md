@@ -1,5 +1,6 @@
 ---
 title: "Buyer Beware, Part 4: Business Integration Planning"
+description: "How to plan integrating an acquisition: choosing an integration strategy, Day 1 readiness, protecting customers and revenue, and merging technology and processes."
 date: 2024-01-25 12:00:00
 categories: [m&a considerations]
 tags: [m&a, integration, business planning, change management, post-acquisition]

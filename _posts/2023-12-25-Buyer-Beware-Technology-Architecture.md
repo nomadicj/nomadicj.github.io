@@ -1,11 +1,12 @@
 ---
 title: "Buyer Beware, Part 3: Technology and Architecture Assessment"
+description: "How to assess an acquisition target's technology: code quality and technical debt, architecture and scalability, dependencies, and security."
 date: 2023-12-25 12:00:00
 categories: [m&a considerations]
 tags: [m&a, technology, architecture, technical debt, scalability]
 series: "buyer-beware-ma"
 series_part: 3
-updated: 2025-05-24
+last_modified_at: 2025-05-24
 update_note: "Enhanced with detailed assessment frameworks and practical evaluation methods"
 ---
 

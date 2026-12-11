@@ -1,11 +1,12 @@
 ---
 title: "Buyer Beware, Part 2: People and Culture Assessment"
+description: "How to assess an acquisition target's people: why you're buying, team skills and leadership, location and compliance constraints, and retention risk."
 date: 2023-11-25 12:00:00
 categories: [m&a considerations]
 tags: [m&a, people, culture, team assessment, retention]
 series: "buyer-beware-ma"
 series_part: 2
-updated: 2025-05-24
+last_modified_at: 2025-05-24
 update_note: "Completed incomplete sections and expanded practical guidance"
 ---
 

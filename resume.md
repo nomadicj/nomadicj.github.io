@@ -2,6 +2,14 @@
 layout: "page"
 title:  "James Armstrong | Seasoned SaaS Engineering Leader"
 date:   2025-05-16 12:00:00
+description: "James Armstrong is an engineering leader in Vancouver, currently Engineering Group Lead at HubSpot, with a background in SaaS, fintech and M&A integration."
+seo:
+  type: Person
+  name: James Armstrong
+  links:
+    - https://www.linkedin.com/in/jnarmstrong
+    - https://github.com/nomadicj
+    - https://bsky.app/profile/armstro.bsky.social
 categories: []
 tags: []
 ---

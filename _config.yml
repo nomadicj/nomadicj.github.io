@@ -1,13 +1,12 @@
 # Site settings
 title: "James Armstrong"
-description: 'Engineering leadership insights, AI strategy, and practical guides for modern software development. Learn about product-aware engineering, team scaling, and building in the age of AI.'
+description: 'James Armstrong on how engineering organizations work: team structure, accountability, M&A due diligence, and building software with AI.'
 url: 'https://www.armstro.ca'
 baseurl: ''
 google_analytics: 'G-H8H411F9KG'
 # disqus_shortname: 'your-disqus-name'
 
 # SEO settings
-logo: /images/profile.jpg
 image: /images/cover.jpg
 social:
   name: James Armstrong
@@ -20,6 +19,8 @@ bluesky:
 
 author:
   name: 'James Armstrong'
+  # Linked from every post's structured data; the About page lists sameAs profiles.
+  url: 'https://www.armstro.ca/resume/'
   # email: j@armstro.ca
   github_username: nomadicj
   linkedin_username: jnarmstrong

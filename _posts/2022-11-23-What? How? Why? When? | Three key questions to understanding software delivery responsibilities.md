@@ -1,5 +1,6 @@
 ---
 title:  "What? How? Why? When? Assigning Software Delivery Responsibilities"
+description: "Who owns which question in software delivery: Product owns why, Engineering owns how, a TPM owns when, and together they agree what to build."
 date:   2022-11-22 21:00:00
 categories: [leadership]
 tags: [agile, organisation dynamics, responsibilities]
