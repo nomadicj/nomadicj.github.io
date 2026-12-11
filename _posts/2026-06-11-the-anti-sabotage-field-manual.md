@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The Anti-Sabotage Field Manual"
+description: "The OSS Simple Sabotage Field Manual inverted for engineering organizations: 23 principles covering decisions and meetings, leadership, and individual contributors."
 date: 2026-06-11
 ---
 

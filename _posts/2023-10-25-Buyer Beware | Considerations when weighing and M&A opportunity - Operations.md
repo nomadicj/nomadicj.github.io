@@ -1,11 +1,12 @@
 ---
 title: "Buyer Beware, Part 1: Operations Assessment"
+description: "How to assess an acquisition target's operations: licensing and IP, cloud and support costs, CI/CD, infrastructure as code, and overall operational maturity."
 date: 2023-10-25 11:00:00
 categories: [m&a considerations]
 tags: [m&a, operations, infrastructure, devops, security]
 series: "buyer-beware-ma"
 series_part: 1
-updated: 2025-05-24
+last_modified_at: 2025-05-24
 update_note: "Completed incomplete sections and improved structure"
 ---
 

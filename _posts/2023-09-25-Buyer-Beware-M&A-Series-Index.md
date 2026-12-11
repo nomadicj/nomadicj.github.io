@@ -1,11 +1,12 @@
 ---
 title: "Buyer Beware: An M&A Due Diligence Guide for Engineering Leaders"
+description: "A four-part framework for engineering leaders doing M&A due diligence: operations, people and culture, technology and architecture, and integration planning."
 date: 2023-09-25 10:00:00
 categories: [m&a considerations]
 tags: [m&a, due diligence, engineering leadership, acquisition, merger]
 series: "buyer-beware-ma"
 series_index: true
-updated: 2025-05-24
+last_modified_at: 2025-05-24
 update_note: "Restructured as comprehensive series with improved navigation"
 ---
 

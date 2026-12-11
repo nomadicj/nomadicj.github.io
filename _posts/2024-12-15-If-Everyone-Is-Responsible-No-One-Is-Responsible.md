@@ -1,5 +1,6 @@
 ---
 title:  "If Everyone Is Responsible, No One Is Responsible"
+description: "Shared responsibility diffuses accountability. How to assign a Directly Responsible Individual (DRI), separate consultation from consent, and avoid common anti-patterns."
 date:   2024-12-15 14:00:00
 categories: [leadership]
 tags: [accountability, decision-making, management philosophy, engineering leadership]
