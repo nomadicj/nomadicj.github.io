@@ -31,7 +31,6 @@ Vancouver, Canada
 Provided fractional engineering leadership and data development consulting for various clients including:
 - MediaValet SDK [GitHub](https://github.com/armstro-ca/mvsdk)/[PyPi](https://pypi.org/project/mvsdk/)
 - MediaValet CLI [GitHub](https://github.com/armstro-ca/mvdam)
-- [Coffee Roaster Analysis](/roasters.html)
 - [FlashAlerter](https://github.com/nomadicj/flashalerter)
 
 ### MediaValet | Vice President of Engineering
