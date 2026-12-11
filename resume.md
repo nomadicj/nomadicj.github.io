@@ -36,7 +36,7 @@ Engineering leader alongside the co-founding CTO of Cacheflow, a fintech startup
 - Built the technical foundation, engineering practices and team that carried the company through a successful acquisition by HubSpot.
 
 ### Armstrong Engineering | Founder & Fractional Engineering Leader
-August 2023 - November 2023 · Vancouver, Canada
+August 2023 - Present · Vancouver, Canada
 
 Fractional engineering leadership and data engineering for clients.
 
