@@ -286,6 +286,7 @@ PLATFORMS
 DEPENDENCIES
   activesupport (>= 6.1.7.5)
   github-pages
+  jekyll-feed
   jekyll-seo-tag
   jekyll-sitemap
   nokogiri (>= 1.14.3)

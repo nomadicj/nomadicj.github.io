@@ -58,7 +58,7 @@ kramdown:
   # do not replace newlines by <br>s
   hard_wrap: false
 
-plugins: ['jekyll-paginate', 'jekyll-seo-tag', 'jekyll-sitemap']
+plugins: ['jekyll-paginate', 'jekyll-feed', 'jekyll-seo-tag', 'jekyll-sitemap']
 exclude:
   # Jekyll's defaults (setting exclude replaces them, so keep them here)
   - Gemfile
