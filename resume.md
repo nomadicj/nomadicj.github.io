@@ -8,10 +8,11 @@ tags: []
 
 Vancouver, British Columbia, Canada · [armstro.ca](https://www.armstro.ca) · GitHub: [nomadicj](https://github.com/nomadicj) / [armstro-ca](https://github.com/armstro-ca)
 
-**Engineering executive with 13 years leading platform, infrastructure and security-sensitive SaaS organizations.** I build the shared platforms, ownership models and operating mechanisms that let engineering organizations scale without losing reliability, security or cost discipline. I've led a ~120-person Platform Engineering organization serving 60M+ accounts and $70M+ in annual eCommerce, unified six acquired technology stacks into one platform, cut infrastructure delivery costs by 50%, and taken a fintech platform from foundation to acquisition. I'm currently Director of Engineering for Deal Execution at HubSpot, leading nearly 50 engineers. I report outcomes to the C-suite in numbers, and I write publicly about accountability, organizational design and how engineering changes when agents write the code.
+**Engineering executive with 13 years leading platform, infrastructure and security-sensitive SaaS organizations.** I build the shared platforms, ownership models and operating mechanisms that let engineering organizations scale without losing reliability, security or cost discipline. I've led a ~120-person Platform Engineering organization serving 60M+ accounts and $70M+ in annual eCommerce, unified six acquired technology stacks into one platform, cut infrastructure delivery costs by 50%, and taken a fintech platform from foundation to acquisition. I'm currently Director of Engineering for Deal Execution at HubSpot, leading nearly 50 engineers, where I grew the RevenueHub license from $0 to $35M in one year. I report outcomes to the C-suite in numbers, and I write publicly about accountability, organizational design and how engineering changes when agents write the code.
 
 ## Selected Impact
 
+- **Revenue:** Grew HubSpot's RevenueHub license from $0 to $35M in one year.
 - **Scale:** Led Uplight's distributed Platform Engineering group of ~120 people across 20 teams, 4 directors and 4 architects. The group owned the APIs, identity, communications, financial services, data lake and IoT platform behind every product.
 - **Multi-year transformation:** Unified the technology stacks of 6 merged companies into a single platform and operating model. Earlier, architected and led the full migration of Vision Critical's product portfolio to AWS.
 - **Cost:** Cut production infrastructure delivery costs by 50% while owning a $5M budget, and introduced infrastructure cost modeling so spend could be tied to product outcomes.
@@ -26,6 +27,7 @@ November 2024 - Present · Vancouver, Canada & Boston, USA
 
 Lead HubSpot's Deal Execution engineering group (nearly 50 engineers), which owns CPQ and the whole experience a sales rep uses to close deals.
 
+- Grew the RevenueHub license from $0 to $35M in one year.
 - Grew scope from the CPQ teams to the entire Deal Execution group.
 
 ### Cacheflow (acquired by HubSpot) | Head of Engineering
@@ -78,6 +80,10 @@ Built and led Core Engineering, Systems Engineering and Infrastructure (~30 peop
 - **Cloud migration:** Architected and led the migration of all products to AWS, guided by a hybrid infrastructure strategy for production and development.
 - **Platform automation:** Built full configuration management and infrastructure-as-code (Chef, CloudFormation, Terraform, Consul, Vault). Automated the stack end to end, from service discovery driving load balancing and monitoring to self-service APIs for client provisioning (product, SSL, DNS, mail).
 - **Reliability:** Established the SRE function and replaced logging (ELK), metrics (StatsD, Graphite, Grafana) and alerting (Nagios, Icinga, PagerDuty) to give everyone from the CTO to individual developers one shared view of operations.
+
+## Education
+
+BSc (Hons), University of Glamorgan (now University of South Wales)
 
 ## Writing & Thought Leadership
 
