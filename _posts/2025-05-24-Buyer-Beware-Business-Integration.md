@@ -1,13 +1,15 @@
 ---
 title: "Buyer Beware | Part 4: Business Integration Planning"
-date: 2024-01-25 12:00:00
+date: 2025-05-24 23:22:47
 categories: [m&a considerations]
 tags: [m&a, integration, business planning, change management, post-acquisition]
 series: "buyer-beware-ma"
 series_part: 4
+redirect_from:
+  - /2024/Buyer-Beware-Business-Integration/
 ---
 
-*This is Part 4 of the [Buyer Beware M&A Series](/2023/Buyer-Beware-M&A-Series-Index/).*
+*This is Part 4 of the [Buyer Beware M&A Series](/2025/Buyer-Beware-M&A-Series-Index/).*
 
 ## Business Integration Assessment Framework
 
@@ -405,6 +407,6 @@ The answer depends on the quality of your integration planning, the realism of y
 
 ---
 
-*Previous: [Part 3: Technology and Architecture Assessment](/2023/Buyer-Beware-Technology-Architecture/) | Return to [Series Index](/2023/Buyer-Beware-M&A-Series-Index/)*
+*Previous: [Part 3: Technology and Architecture Assessment](/2025/Buyer-Beware-Technology-Architecture/) | Return to [Series Index](/2025/Buyer-Beware-M&A-Series-Index/)*
 
 **Series Complete**: You now have a comprehensive framework for M&A due diligence covering Operations, People, Technology, and Business Integration planning.

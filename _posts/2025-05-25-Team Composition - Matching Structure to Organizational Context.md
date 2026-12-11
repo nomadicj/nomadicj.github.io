@@ -1,9 +1,11 @@
 ---
 title: "Team Composition: Matching Structure to Organizational Context"
-date: 2023-08-08 12:00:00
+date: 2025-05-25 17:47:20
 categories: [organisation structure, leadership]
 tags: [team composition, organizational maturity, business value, leadership strategy]
 description: "How to choose the right team structure based on your organization's maturity, urgency needs, and business value connection requirements."
+redirect_from:
+  - /2023/Team-Composition-Matching-Structure-to-Organizational-Context/
 ---
 
 The most common mistake I see leaders make with team composition is treating it as a static organizational chart problem rather than a dynamic tool that should adapt to context. The question isn't "what's the best team structure?" but rather "what team structure serves our current organizational context and business needs?"

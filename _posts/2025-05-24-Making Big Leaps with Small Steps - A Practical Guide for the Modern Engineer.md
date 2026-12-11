@@ -6,6 +6,7 @@ categories: [engineering, productivity, ai, methodology]
 tags: [incremental delivery, ci/cd, ai assistance, engineering practices, feature development, agile]
 description: "Master incremental delivery with AI assistance and CI/CD automation. A practical 4-step framework for shipping faster, reducing risk, and maximizing business impact through small iterations."
 keywords: ["incremental delivery", "CI/CD", "AI assistance", "software development", "engineering productivity", "agile methodology", "DevOps", "deployment strategy"]
+last_modified_at: 2025-05-25
 history:
   - date: "2025-05-24"
     change: "Initial publication"

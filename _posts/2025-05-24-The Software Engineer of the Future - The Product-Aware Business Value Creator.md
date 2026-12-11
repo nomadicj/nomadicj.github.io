@@ -1,13 +1,14 @@
 ---
 layout: post
 title: "The Software Engineer of the Future: The Product-Aware Business Value Creator"
-date: 2025-05-17 12:00:00
+date: 2025-05-24 16:39:24
 categories: [engineering, product, career, business]
 tags: [software engineering, product management, business value, career development, technical leadership]
 description: "Transform from code executor to product engineer. Learn essential skills for bridging technical excellence with business impact, customer empathy, and strategic thinking in modern software development."
 keywords: ["product engineering", "software engineering career", "business impact", "technical leadership", "customer empathy", "engineering skills", "product mindset", "career development"]
+last_modified_at: 2025-05-25
 history:
-  - date: "2025-05-17"
+  - date: "2025-05-24"
     change: "Initial publication"
   - date: "2025-05-25"
     change: "Reworked to maintain challenging tone while adding organizational context"

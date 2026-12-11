@@ -1,15 +1,15 @@
 ---
 title: "Buyer Beware | Part 3: Technology and Architecture Assessment"
-date: 2023-12-25 12:00:00
+date: 2025-05-24 22:57:47
 categories: [m&a considerations]
 tags: [m&a, technology, architecture, technical debt, scalability]
 series: "buyer-beware-ma"
 series_part: 3
-updated: 2025-05-24
-update_note: "Enhanced with detailed assessment frameworks and practical evaluation methods"
+redirect_from:
+  - /2023/Buyer-Beware-Technology-Architecture/
 ---
 
-*This is Part 3 of the [Buyer Beware M&A Series](/2023/Buyer-Beware-M&A-Series-Index/).*
+*This is Part 3 of the [Buyer Beware M&A Series](/2025/Buyer-Beware-M&A-Series-Index/).*
 
 ## Technology and Architecture Assessment Framework
 
@@ -420,8 +420,8 @@ The most successful technology acquisitions balance current value with future po
 
 Technology assessment requires both technical depth and business judgment. The goal is to understand not just what the technology can do today, but what it will cost to make it do what you need tomorrow.
 
-**Next in Series**: [Part 4: Business Integration Planning](/2024/Buyer-Beware-Business-Integration/)
+**Next in Series**: [Part 4: Business Integration Planning](/2025/Buyer-Beware-Business-Integration/)
 
 ---
 
-*Previous: [Part 2: People and Culture Assessment](/2023/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-People/) | Return to [Series Index](/2023/Buyer-Beware-M&A-Series-Index/)*
+*Previous: [Part 2: People and Culture Assessment](/2022/Buyer-Beware-Considerations-when-weighing-and-M&A-opportunity-People/) | Return to [Series Index](/2025/Buyer-Beware-M&A-Series-Index/)*
