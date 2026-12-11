@@ -1,5 +1,5 @@
 ---
-title: "Buyer Beware | Part 3: Technology and Architecture Assessment"
+title: "Buyer Beware, Part 3: Technology and Architecture Assessment"
 date: 2023-12-25 12:00:00
 categories: [m&a considerations]
 tags: [m&a, technology, architecture, technical debt, scalability]

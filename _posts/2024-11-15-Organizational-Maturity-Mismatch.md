@@ -1,5 +1,5 @@
 ---
-title: "The Organizational Mismatch Problem | Why Great People Fail in the Wrong Stage"
+title: "The Organizational Mismatch Problem"
 date: 2024-11-15 14:00:00
 categories: [leadership]
 tags: [hiring, organizational development, team scaling, startup culture, enterprise culture]

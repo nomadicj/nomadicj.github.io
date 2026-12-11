@@ -1,5 +1,5 @@
 # Site settings
-title: "James Armstrong | Engineering Leadership & AI Strategy"
+title: "James Armstrong"
 description: 'Engineering leadership insights, AI strategy, and practical guides for modern software development. Learn about product-aware engineering, team scaling, and building in the age of AI.'
 url: 'https://www.armstro.ca'
 baseurl: ''
@@ -81,5 +81,4 @@ exclude:
   - .dockerignore
   - docker-compose.yml
   - scripts/
-  - screenshot.png
   - '*.backup'

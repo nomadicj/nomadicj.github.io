@@ -1,5 +1,5 @@
 ---
-title: "Buyer Beware | Part 2: People and Culture Assessment"
+title: "Buyer Beware, Part 2: People and Culture Assessment"
 date: 2023-11-25 12:00:00
 categories: [m&a considerations]
 tags: [m&a, people, culture, team assessment, retention]

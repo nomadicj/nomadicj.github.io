@@ -17,13 +17,16 @@ This isn't about blame—it's about clarity. Diffused responsibility creates dif
 
 Responsibility diffusion manifests in predictable ways across engineering organizations:
 
-**The Committee Decision That Never Gets Made**
+### The Committee Decision That Never Gets Made
+
 Five senior engineers spend six months debating architectural approaches. Each has valid input, everyone's voice is heard, but no decision emerges. Meanwhile, the product team builds workarounds, technical debt accumulates, and the window of opportunity closes.
 
-**The Incident Response Where Everyone and No One Owns Recovery**
+### The Incident Response Where Everyone and No One Owns Recovery
+
 A production outage affects customers. The database team says it's an application issue. The application team points to infrastructure. Infrastructure suggests it's a database problem. Three hours later, customers are still down because no single person felt empowered to make recovery decisions.
 
-**The Project Where Success Has Many Parents But Failure Is an Orphan**
+### The Project Where Success Has Many Parents But Failure Is an Orphan
+
 A high-visibility project succeeds and everyone claims credit for their contribution. The same project structure fails on the next initiative, and suddenly no one remembers who was supposed to ensure success.
 
 The pattern is clear: when responsibility is shared, accountability disappears.
@@ -32,16 +35,20 @@ The pattern is clear: when responsibility is shared, accountability disappears.
 
 Organizations gravitate toward shared responsibility for understandable reasons:
 
-**Fear of Blame Culture**
+### Fear of Blame Culture
+
 Nobody wants to be the person who "failed" when things go wrong. Shared responsibility feels safer—if everyone's accountable, no individual bears the burden of failure.
 
-**Collaborative Ideals**
+### Collaborative Ideals
+
 Modern engineering culture values collaboration, consensus, and inclusive decision-making. Assigning clear ownership can feel at odds with these values.
 
-**Complexity Acknowledgment**
+### Complexity Acknowledgment
+
 Most outcomes genuinely result from multiple people's contributions. It feels artificial to assign ownership when success depends on many factors.
 
-**Authority Uncertainty**
+### Authority Uncertainty
+
 In flat organizations, it's often unclear who has the authority to make binding decisions. Shared responsibility becomes a default when hierarchy is ambiguous.
 
 These are valid concerns, but they create a false choice between collaboration and accountability.
@@ -116,16 +123,20 @@ When the DRI lacks authority to make necessary decisions or access required reso
 
 ## Common Anti-Patterns to Avoid
 
-**The Responsibility Hot Potato**
+### The Responsibility Hot Potato
+
 Shuffling accountability between people or teams when challenges arise. Once assigned, accountability should only change through deliberate decision, not convenience.
 
-**The Accountability Theater**
+### The Accountability Theater
+
 Assigning responsibility for show while maintaining informal decision-making processes that bypass the accountable person.
 
-**The Blame Game**
+### The Blame Game
+
 Using clear accountability as a weapon for assigning fault rather than a tool for ensuring outcomes.
 
-**The Authority Mismatch**
+### The Authority Mismatch
+
 Holding someone accountable for outcomes without giving them authority to make necessary decisions.
 
 ## Making It Work in Practice

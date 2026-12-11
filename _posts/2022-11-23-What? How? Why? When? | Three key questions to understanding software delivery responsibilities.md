@@ -1,5 +1,5 @@
 ---
-title:  "What? How? Why? When? | Three key questions to understanding software delivery responsibilities"
+title:  "What? How? Why? When? Assigning Software Delivery Responsibilities"
 date:   2022-11-22 21:00:00
 categories: [leadership]
 tags: [agile, organisation dynamics, responsibilities]

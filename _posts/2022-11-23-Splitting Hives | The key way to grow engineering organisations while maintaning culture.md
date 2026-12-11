@@ -1,5 +1,5 @@
 ---
-title:  "Splitting Hives | The Key Way to Grow Engineering Organizations While Maintaining Culture"
+title:  "Splitting Hives: Growing Engineering Organizations Without Losing Culture"
 date:   2022-11-23 21:00:00
 categories: [ops]
 tags: [dev management, culture, team growth, engineering leadership]

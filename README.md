@@ -1,45 +1,29 @@
-# jekyll-uno
+# armstro.ca
 
-Jekyll-Uno - a minimal, responsive theme for Jekyll based on the [Uno](https://github.com/daleanthony/Uno) theme for Ghost.
+Source for [armstro.ca](https://www.armstro.ca), James Armstrong's blog on engineering leadership and building software.
 
-> :warning:
-  This theme requires ruby and rubygems installed
+Built with Jekyll and served by GitHub Pages from `master`.
 
-### Features
+## Running locally
 
-* Clean layout
-* Resposive layout
-* Pagination
-* Syntax highlighting
-* Social links
-* Tags listing page
-* Categories listing page
-* Google Analytics integration
-* Disqus integration
+```sh
+bundle install
+bundle exec jekyll serve --watch
+```
 
----
+Then open http://localhost:4000/. Use `--drafts` to include posts from `_drafts/`.
 
-### Install and Test
+If your system Ruby is too old, `docker compose up` runs the same thing in a container.
 
-1. Download or clone repo `git clone git@github.com:joshgerdes/jekyll-uno.git`
-2. Enter the folder: `cd jekyll-uno/`
-3. If you don't have bundler installed: `gem install bundler`
-3. Install Ruby gems: `bundle install`
-4. Start Jekyll server: `bundle exec jekyll serve --watch`
+## Layout
 
-Access via: [http://localhost:4000/jekyll-uno/](http://localhost:4000/jekyll-uno/)
+- `_posts/`: published posts, named `YYYY-MM-DD-title.md`
+- `_drafts/`: unpublished drafts
+- `_ideas/`: short posts pulled from Bluesky by `.github/workflows/fetch-bluesky-posts.yml`
+- `_layouts/`, `_includes/`: templates
+- `css/main.scss`: all site styles
+- `images/`: image assets
 
----
+## Licence
 
-### Demo and Download
-
-[Demo](http://joshgerdes.com/jekyll-uno/)
-[Download](https://github.com/joshgerdes/jekyll-uno/archive/master.zip)
-
-![jekyll-uno - free Jekyll theme](/screenshot.png)
-
----
-
-### Copyright and license
-
-It is under [the MIT license](/LICENSE).
+The site was originally based on the [Jekyll-Uno](https://github.com/joshgerdes/jekyll-uno) theme (MIT, see `LICENSE`). Post content is © James Armstrong.
