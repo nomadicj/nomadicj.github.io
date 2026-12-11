@@ -1,9 +1,14 @@
-<footer class="footer">
-  <span class="footer__copyright">
-    &copy; {{ site.time | date: '%Y' }} {{ site.author.name }}. All rights reserved.
-    {{ }}
-  </span>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <span>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}</span>
+    <nav class="site-footer__links" aria-label="Elsewhere">
+      {% if site.author.github_username %}<a href="https://github.com/{{ site.author.github_username }}">GitHub</a>{% endif %}
+      {% if site.author.linkedin_username %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin_username }}">LinkedIn</a>{% endif %}
+      {% if site.bluesky.username %}<a href="https://bsky.app/profile/{{ site.bluesky.username }}">Bluesky</a>{% endif %}
+      <a href="{{ site.baseurl }}/feed.xml">RSS</a>
+      <a href="{{ site.baseurl }}/british-idioms">British idioms</a>
+    </nav>
+  </div>
 </footer>
 
-<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-<script type="text/javascript" src="{{ site.baseurl }}/js/main.js?{{site.time | date: '%s%N'}}"></script>
+<script src="{{ site.baseurl }}/js/main.js"></script>

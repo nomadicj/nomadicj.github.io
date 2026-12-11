@@ -5,8 +5,6 @@ permalink: /ideas/
 description: "Random thoughts and ideas from my Bluesky feed - engineering insights, observations, and musings."
 ---
 
-# Ideas & Thoughts
-
 A collection of random thoughts, observations, and ideas from my [Bluesky feed](https://bsky.app/profile/{{ site.bluesky.username }}). These are usually shorter-form content that doesn't warrant a full blog post but might spark interesting discussions.
 
 <div class="ideas-feed">
