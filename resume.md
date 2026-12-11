@@ -38,10 +38,7 @@ Engineering leader alongside the co-founding CTO of Cacheflow, a fintech startup
 ### Armstrong Engineering | Founder & Fractional Engineering Leader
 August 2023 - November 2023 · Vancouver, Canada
 
-Fractional engineering leadership and data engineering for clients, including open-source tooling:
-
-- MediaValet Python SDK ([GitHub](https://github.com/armstro-ca/mvsdk) / [PyPI](https://pypi.org/project/mvsdk/)) and CLI ([GitHub](https://github.com/armstro-ca/mvdam))
-- [FlashAlerter](https://github.com/nomadicj/flashalerter)
+Fractional engineering leadership and data engineering for clients.
 
 ### MediaValet | Vice President of Engineering
 April 2022 - July 2023 · Vancouver, Canada
