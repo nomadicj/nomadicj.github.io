@@ -5,6 +5,8 @@ description: "The OSS Simple Sabotage Field Manual inverted for engineering orga
 date: 2026-06-11
 ---
 
+**TL;DR:** Most engineering organizations accidentally run the playbook from the OSS's 1944 sabotage manual: committees, endless review, approval gates, and knowledge that never gets written down. The counter comes down to three things: push decisions to the people with the most context, treat cognitive load as the scarce resource it is, and make the truth safe to carry.
+
 The OSS published their *Simple Sabotage Field Manual* in 1944 to help occupied citizens quietly destroy their enemies from the inside. The terrifying part isn't that it worked during wartime — it's that most engineering organizations reproduce every tactic on the list, accidentally, every single quarter.
 
 The manual had three audiences: people running meetings, people managing others, and individual contributors. The inverse follows the same structure. Each principle below is the direct counter to a specific sabotage tactic — reframed for the engineering organizations that actually need it.

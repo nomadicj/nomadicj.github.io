@@ -6,6 +6,8 @@ categories: [leadership]
 tags: [accountability, decision-making, management philosophy, engineering leadership]
 ---
 
+**TL;DR:** When a decision or outcome is everyone's responsibility, nobody owns it, and things stall. Give every significant decision one Directly Responsible Individual (DRI) with the authority to match. The DRI consults widely but doesn't need everyone's consent; everyone else's job is to give honest input, then support the call.
+
 ## The Accountability Paradox
 
 The product launch failed. The security incident escalated. The deadline was missed by three weeks. In the post-mortem, everyone points to shared responsibility: "We were all working on it," "It was a team effort," "Everyone had input on the decision."
@@ -60,7 +62,7 @@ Clear accountability doesn't eliminate collaboration—it enables it. The key is
 
 ### Directly Responsible Individual (DRI)
 
-Every significant decision and outcome needs exactly one person who is ultimately accountable. This doesn't mean they work alone—it means they are responsible for ensuring the right outcome happens.
+A Directly Responsible Individual (DRI) is the one person ultimately accountable for a decision or outcome. Every significant decision and outcome needs exactly one. This doesn't mean they work alone—it means they are responsible for ensuring the right outcome happens.
 
 **What the DRI Owns:**
 - Final decision-making authority
@@ -76,8 +78,8 @@ Every significant decision and outcome needs exactly one person who is ultimatel
 
 ### The Consultation vs. Consent Model
 
-**Consultation**: The DRI gathers input, considers perspectives, and makes informed decisions.
-**Consent**: The DRI makes decisions that others must actively agree with.
+- **Consultation**: The DRI gathers input, considers perspectives, and makes informed decisions.
+- **Consent**: The DRI makes decisions that others must actively agree with.
 
 Most organizations accidentally operate in consent mode, where any stakeholder can block decisions. This creates the "everyone is responsible" problem. Consultation mode preserves collaboration while maintaining clear accountability.
 
@@ -103,24 +105,24 @@ Both the DRI and consultees have responsibilities:
 
 Every project, decision, and outcome needs a clearly identified DRI. This should be explicit, documented, and communicated to all stakeholders.
 
-**Bad**: "The engineering team is responsible for the API redesign."
-**Good**: "Sarah is responsible for the API redesign, with input from the platform team and product requirements from Mike."
+- **Bad**: "The engineering team is responsible for the API redesign."
+- **Good**: "Sarah is responsible for the API redesign, with input from the platform team and product requirements from Mike."
 
 ### Scope Definition
 
 Clear accountability requires clear scope. The DRI needs to understand exactly what they're accountable for and what falls outside their responsibility.
 
-**Timeline Boundaries**: Are you responsible for hitting the original deadline or the best achievable deadline given current constraints?
-**Quality Standards**: Are you responsible for zero bugs or for quality appropriate to the use case and timeline?
-**Resource Constraints**: Are you responsible for delivery regardless of resources or for best outcome given available resources?
+- **Timeline Boundaries**: Are you responsible for hitting the original deadline or the best achievable deadline given current constraints?
+- **Quality Standards**: Are you responsible for zero bugs or for quality appropriate to the use case and timeline?
+- **Resource Constraints**: Are you responsible for delivery regardless of resources or for best outcome given available resources?
 
 ### Escalation Paths
 
 When the DRI lacks authority to make necessary decisions or access required resources, clear escalation paths prevent accountability from becoming a trap.
 
-**Authority Gaps**: What decisions require escalation to leadership?
-**Resource Constraints**: How are resource conflicts resolved?
-**Cross-team Dependencies**: Who resolves conflicts between teams?
+- **Authority Gaps**: What decisions require escalation to leadership?
+- **Resource Constraints**: How are resource conflicts resolved?
+- **Cross-team Dependencies**: Who resolves conflicts between teams?
 
 ## Common Anti-Patterns to Avoid
 

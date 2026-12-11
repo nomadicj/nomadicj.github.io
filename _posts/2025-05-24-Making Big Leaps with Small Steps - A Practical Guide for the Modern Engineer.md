@@ -145,10 +145,10 @@ Here's how I've seen modern engineers approach a complex feature request:
 
 In my experience, when engineers master this approach, something remarkable happens:
 
-**Month 1**: They're shipping 3x more frequently than their peers
-**Month 3**: They're delivering measurable business impact every week
-**Month 6**: Stakeholders see them as the engineer who "gets things done"
-**Month 12**: They're leading technical decisions because they consistently deliver
+- **Month 1**: They're shipping 3x more frequently than their peers
+- **Month 3**: They're delivering measurable business impact every week
+- **Month 6**: Stakeholders see them as the engineer who "gets things done"
+- **Month 12**: They're leading technical decisions because they consistently deliver
 
 The engineers who embrace this paradigm aren't just more productive—they're more valuable. They understand that in the age of AI and automation, the art isn't in the craftsmanship of individual lines of code. The art is in orchestrating the tools to deliver continuous business value.
 
