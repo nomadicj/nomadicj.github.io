@@ -32,6 +32,13 @@ defaults:
       type: 'posts'
     values:
         layout: 'post'
+  -
+    # Default share image (og:image / twitter:image) for every post and page.
+    # A post or page can set its own `image:` in front matter to override it.
+    scope:
+      path: ''
+    values:
+      image: /images/social-default.jpg
 
 # Build settings
 destination: _site
