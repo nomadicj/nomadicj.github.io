@@ -1,5 +1,5 @@
 ---
-title: "Buyer Beware | The Complete M&A Due Diligence Guide for Engineering Leaders"
+title: "Buyer Beware: An M&A Due Diligence Guide for Engineering Leaders"
 date: 2023-09-25 10:00:00
 categories: [m&a considerations]
 tags: [m&a, due diligence, engineering leadership, acquisition, merger]

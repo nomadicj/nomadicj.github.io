@@ -1,5 +1,5 @@
 ---
-title: "The Right Person, Right Time, Right Experience Problem | Why Great Hires Fail Despite Everything Looking Perfect"
+title: "The Right Person, Right Time, Right Experience Problem"
 date: 2024-05-24 14:00:00
 categories: [leadership]
 tags: [hiring, organizational development, career timing, leadership, startup scaling]

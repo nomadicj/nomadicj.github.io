@@ -1,5 +1,5 @@
 ---
-title: "Buyer Beware | Part 4: Business Integration Planning"
+title: "Buyer Beware, Part 4: Business Integration Planning"
 date: 2024-01-25 12:00:00
 categories: [m&a considerations]
 tags: [m&a, integration, business planning, change management, post-acquisition]

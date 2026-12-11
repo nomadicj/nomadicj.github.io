@@ -1,6 +1,6 @@
 services:
   jekyll:
-    image: arm64v8/ruby:3.0
+    image: ruby:3.3
     command: >
       bash -c "
         gem install bundler jekyll &&
